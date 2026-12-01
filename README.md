@@ -1,6 +1,6 @@
 # Paper Plane Post for agents
 
-Send postcards and letters anywhere in the world.
+Postcards, letters, and Certified Mail, sent from chat.
 
 Start an unpaid draft from your assistant, then open the returned link to review the photo, finish the note and address, and pay for printing and mailing on [Paper Plane Post](https://paperplanepost.com).
 

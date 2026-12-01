@@ -2,7 +2,7 @@
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "paper-plane-post",
   "version": "1.2.0",
-  "description": "Send postcards and letters anywhere in the world",
+  "description": "Postcards, letters, and Certified Mail, sent from chat",
   "author": {
     "name": "Paper Plane Post, Inc.",
     "url": "https://paperplanepost.com"
@@ -20,7 +20,7 @@
       "interface": {
         "displayName": "Paper Plane Post",
         "shortDescription": "Postcards and letters by mail",
-        "longDescription": "Send real mail from ChatGPT: photo postcards to 194 countries, and printed letters from your text or a PDF, including USPS Certified Mail with a return receipt within the US. Use a photo you uploaded, an image you made in ChatGPT, or a public image link. Mail one piece or a batch of up to 50 in one order, each to its own recipient with its own note. Paper Plane Post builds the order and checks every address. You review each piece, fix any address, and pay on the website, then we print, stamp and mail it. Ask about an order later to see whether it was paid, printed and mailed, and when it should arrive. No account needed. Order links are good for about a week.",
+        "longDescription": "Sending holiday cards to thirty people is mostly not writing. It's printing, addressing, stamping, and finding a mailbox.\n\nWith Paper Plane Post, you give ChatGPT a photo, a few words, and your list of people. It drafts all thirty cards as one order. You open a link to paperplanepost.com, look through a print proof of every card and every address, and pay there once. We print them and mail them.\n\nChatGPT never charges anything, and you don't need an account. Later, ask it whether the order was accepted for mailing and when the cards should arrive.\n\nOne order can hold up to 50 pieces, and they don't all have to match: a postcard to your aunt in Osaka, a thank-you letter to your neighbor, a lease notice to a tenant.\n\nWhat you can send:\n- Postcards from your own photo, with a handwritten-style note. 4x6 from the US to 194 countries; 6x9 within the US. Postage included.\n- Letters written with ChatGPT, or a PDF up to 11 pages, in black and white or color, mailed worldwide from the US.\n- USPS Certified Mail for US letters, which gives you proof of mailing and delivery, with an optional electronic return receipt.\n- Up to 50 pieces per order, mixing postcards and letters.",
         "developerName": "Paper Plane Post, Inc.",
         "category": "Creativity",
         "capabilities": [

@@ -1,8 +1,21 @@
 # Paper Plane Post for Claude
 
-Send postcards and letters anywhere in the world.
+Postcards, letters, and Certified Mail, sent from chat.
 
-Ask Claude to mail a photo postcard, a letter from your text or a public PDF, or a USPS Certified letter with a return receipt, to one person or up to 50. Claude creates an unpaid order; open **Review and pay** to check every piece and address and pay on Paper Plane Post. Creating an order never charges you or mails anything, and you don't need a Paper Plane Post account.
+Sending holiday cards to thirty people is mostly not writing. It's printing, addressing, stamping, and finding a mailbox.
+
+With Paper Plane Post, you give Claude a photo, a few words, and your list of people. It drafts all thirty cards as one order. You open a link to paperplanepost.com, look through a print proof of every card and every address, and pay there once. We print them and mail them.
+
+Claude never charges anything, and you don't need an account. Later, ask it whether the order was accepted for mailing and when the cards should arrive.
+
+One order can hold up to 50 pieces, and they don't all have to match: a postcard to your aunt in Osaka, a thank-you letter to your neighbor, a lease notice to a tenant.
+
+What you can send:
+
+- Postcards from your own photo, with a handwritten-style note. 4x6 from the US to 194 countries; 6x9 within the US. From $3 in the US, $5 abroad, postage included.
+- Letters written with Claude, or a PDF up to 11 pages, in black and white or color, mailed worldwide from the US. From $3.
+- USPS Certified Mail for US letters, which gives you proof of mailing and delivery, with an optional electronic return receipt.
+- Up to 50 pieces per order, mixing postcards and letters.
 
 This package contains the Claude manifest, a remote MCP connection, a mail skill, and a `/paper-plane-post:postcard` command. The server exposes `create_mail_order` to create an unpaid order and read-only `get_mail_order` to display an existing order's link and inline button. The production endpoint is `https://api.paperplanepost.com/v1/mcp`, with no authentication.
 
