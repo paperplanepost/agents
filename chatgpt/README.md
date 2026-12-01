@@ -1,6 +1,6 @@
 # Paper Plane Post for ChatGPT and Codex
 
-Send postcards and letters anywhere in the world.
+Postcards, letters, and Certified Mail, sent from chat.
 
 Two tools on one MCP server:
 

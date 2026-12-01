@@ -2,7 +2,7 @@
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "paper-plane-post",
   "version": "1.2.0",
-  "description": "Send postcards and letters anywhere in the world",
+  "description": "Postcards, letters, and Certified Mail, sent from chat",
   "author": {
     "name": "Paper Plane Post, Inc.",
     "url": "https://paperplanepost.com"
@@ -20,7 +20,7 @@
       "interface": {
         "displayName": "Paper Plane Post",
         "shortDescription": "Postcards and letters by mail",
-        "longDescription": "Send real mail from ChatGPT: photo postcards to 194 countries, and printed letters from your text or a PDF, including USPS Certified Mail with a return receipt within the US. Use a photo you uploaded, an image you made in ChatGPT, or a public image link. Mail one piece or a batch of up to 50 in one order, each to its own recipient with its own note. Paper Plane Post builds the order and checks every address. You review each piece, fix any address, and pay on the website, then we print, stamp and mail it. Ask about an order later to see whether it was paid, printed and mailed, and when it should arrive. No account needed. Order links are good for about a week.",
+        "longDescription": "You tell ChatGPT who you'd like to write to. A few days later, a real postcard or letter is in their mailbox.\n\nHere's how. ChatGPT drafts it with you: your photo and a short note for a postcard, or a letter it writes with you, or a PDF you already have. Then you get a link. On paperplanepost.com you see every piece exactly as it will print, fix any address, and pay. We print, stamp, and mail it from the US.\n\nWhat you can send:\n- Postcards from your own photo. 4×6 to 194 countries, or 6×9 within the US.\n- Letters, written with ChatGPT or from your PDF (up to 11 pages). Mailed worldwide, in black and white or color.\n- USPS Certified Mail for US letters, with an optional electronic return receipt. Proof you sent it, and proof it arrived, for leases, notices, and disputes.\n- Up to 50 pieces in one order, to different people, mixing postcards and letters. Holiday cards, thank-yous, invitations.\n\nPostage is always included.\n\nChatGPT never charges you, and you don't need an account. Nothing is printed until you've checked it and paid on the website. Later, just ask ChatGPT: was it mailed, and when will it arrive?",
         "developerName": "Paper Plane Post, Inc.",
         "category": "Creativity",
         "capabilities": [

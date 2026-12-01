@@ -1,8 +1,21 @@
 # Paper Plane Post for Claude
 
-Send postcards and letters anywhere in the world.
+Postcards, letters, and Certified Mail, sent from chat.
 
-Ask Claude to mail a photo postcard, a letter from your text or a public PDF, or a USPS Certified letter with a return receipt, to one person or up to 50. Claude creates an unpaid order; open **Review and pay** to check every piece and address and pay on Paper Plane Post. Creating an order never charges you or mails anything, and you don't need a Paper Plane Post account.
+You tell Claude who you'd like to write to. A few days later, a real postcard or letter is in their mailbox.
+
+Here's how. Claude drafts it with you: your photo and a short note for a postcard, or a letter it writes with you, or a PDF you already have. Then you get a link. On paperplanepost.com you see every piece exactly as it will print, fix any address, and pay. We print, stamp, and mail it from the US.
+
+What you can send:
+
+- Postcards from your own photo. 4×6 to 194 countries, from $3 in the US and $5 abroad. 6×9 within the US, $5.
+- Letters, written with Claude or from your PDF (up to 11 pages). From $3, mailed worldwide. Black and white, or color for $3 more.
+- USPS Certified Mail for US letters, with an optional electronic return receipt. Proof you sent it, and proof it arrived, for leases, notices, and disputes.
+- Up to 50 pieces in one order, to different people, mixing postcards and letters. Holiday cards, thank-yous, invitations.
+
+Postage is included in every price.
+
+Claude never charges you, and you don't need an account. Nothing is printed until you've checked it and paid on the website. Later, just ask Claude: was it mailed, and when will it arrive?
 
 This package contains the Claude manifest, a remote MCP connection, a mail skill, and a `/paper-plane-post:postcard` command. The server exposes `create_mail_order` to create an unpaid order and read-only `get_mail_order` to display an existing order's link and inline button. The production endpoint is `https://api.paperplanepost.com/v1/mcp`, with no authentication.
 
