@@ -2,20 +2,20 @@
 
 Postcards, letters, and Certified Mail, sent from chat.
 
-Sending holiday cards to thirty people is mostly not writing. It's printing, addressing, stamping, and finding a mailbox.
+You tell Claude who you'd like to write to. A few days later, a real postcard or letter is in their mailbox.
 
-With Paper Plane Post, you give Claude a photo, a few words, and your list of people. It drafts all thirty cards as one order. You open a link to paperplanepost.com, look through a print proof of every card and every address, and pay there once. We print them and mail them.
-
-Claude never charges anything, and you don't need an account. Later, ask it whether the order was accepted for mailing and when the cards should arrive.
-
-One order can hold up to 50 pieces, and they don't all have to match: a postcard to your aunt in Osaka, a thank-you letter to your neighbor, a lease notice to a tenant.
+Here's how. Claude drafts it with you: your photo and a short note for a postcard, or a letter it writes with you, or a PDF you already have. Then you get a link. On paperplanepost.com you see every piece exactly as it will print, fix any address, and pay. We print, stamp, and mail it from the US.
 
 What you can send:
 
-- Postcards from your own photo, with a handwritten-style note. 4x6 from the US to 194 countries; 6x9 within the US. From $3 in the US, $5 abroad, postage included.
-- Letters written with Claude, or a PDF up to 11 pages, in black and white or color, mailed worldwide from the US. From $3.
-- USPS Certified Mail for US letters, which gives you proof of mailing and delivery, with an optional electronic return receipt.
-- Up to 50 pieces per order, mixing postcards and letters.
+- Postcards from your own photo. 4×6 to 194 countries, from $3 in the US and $5 abroad. 6×9 within the US, $5.
+- Letters, written with Claude or from your PDF (up to 11 pages). From $3, mailed worldwide. Black and white, or color for $3 more.
+- USPS Certified Mail for US letters, with an optional electronic return receipt. Proof you sent it, and proof it arrived, for leases, notices, and disputes.
+- Up to 50 pieces in one order, to different people, mixing postcards and letters. Holiday cards, thank-yous, invitations.
+
+Postage is included in every price.
+
+Claude never charges you, and you don't need an account. Nothing is printed until you've checked it and paid on the website. Later, just ask Claude: was it mailed, and when will it arrive?
 
 This package contains the Claude manifest, a remote MCP connection, a mail skill, and a `/paper-plane-post:postcard` command. The server exposes `create_mail_order` to create an unpaid order and read-only `get_mail_order` to display an existing order's link and inline button. The production endpoint is `https://api.paperplanepost.com/v1/mcp`, with no authentication.
 
