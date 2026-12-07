@@ -52,8 +52,6 @@ type Evidence = {
   sourceDigest: string
   checks: Record<string, { passed: boolean; receipt: string }>
 }
-// This standalone CLI parses untrusted JSON at its file boundary without a runtime dependency.
-/* oxlint-disable anti-slop/no-runtime-typeof */
 const readEvidence = async (filename: string): Promise<Evidence> => {
   const value: unknown = await Bun.file(filename).json()
   if (
@@ -68,7 +66,8 @@ const readEvidence = async (filename: string): Promise<Evidence> => {
     throw new Error("Evidence must contain sourceDigest and checks")
   }
   const checks: Evidence["checks"] = {}
-  for (const [name, check] of Object.entries(value.checks)) {
+  const entries: Array<[string, unknown]> = Object.entries(value.checks)
+  for (const [name, check] of entries) {
     if (
       !check ||
       typeof check !== "object" ||
@@ -84,7 +83,6 @@ const readEvidence = async (filename: string): Promise<Evidence> => {
   }
   return { checks, sourceDigest: value.sourceDigest }
 }
-/* oxlint-enable anti-slop/no-runtime-typeof */
 type OpenAI = (typeof manifest.extensions)["com.openai"]
 const listing: OpenAI["interface"] & {
   supportURL?: string
@@ -93,7 +91,7 @@ const listing: OpenAI["interface"] & {
 const review: OpenAI["review"] & {
   demo_recording_url?: string
 } = manifest.extensions["com.openai"].review
-const blockers: string[] = []
+const blockers: Array<string> = []
 
 assert(
   manifest.$schema === "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
