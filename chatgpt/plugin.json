@@ -8,12 +8,7 @@
     "url": "https://paperplanepost.com"
   },
   "homepage": "https://paperplanepost.com",
-  "keywords": [
-    "postcard",
-    "letter",
-    "mail",
-    "certified mail"
-  ],
+  "keywords": ["postcard", "letter", "mail", "certified mail"],
   "extensions": {
     "com.openai": {
       "interface": {
@@ -48,9 +43,7 @@
             {
               "description": "Uploaded photo to a postcard with a partial address",
               "prompt": "Turn the attached photo into a postcard to Alex in Seattle, US, with the note 'Wish you were here!'. I will fill in the rest of the address on the website.",
-              "file_attachment_urls": [
-                "https://paperplanepost.com/story/vacation.jpg"
-              ],
+              "file_attachment_urls": ["https://paperplanepost.com/story/vacation.jpg"],
               "tools_triggered": "create_mail_order",
               "expected_behavior": "Transfer the attached image and call create_mail_order with one postcard item that points to it, the exact note, and only the supplied recipient fields, country US. Do not invent a street address or ask for the missing fields. Return the order link; the card shows 1 piece and its total, and the page shows the photo, the note and an incomplete address to finish. Do not claim it was paid or mailed."
             },

@@ -16,10 +16,5 @@
   "documentationUrl": "https://paperplanepost.com/for/agents",
   "supportUrl": "https://paperplanepost.com/support",
   "termsOfServiceUrl": "https://paperplanepost.com/terms",
-  "keywords": [
-    "postcard",
-    "letter",
-    "mail",
-    "certified mail"
-  ]
+  "keywords": ["postcard", "letter", "mail", "certified mail"]
 }
